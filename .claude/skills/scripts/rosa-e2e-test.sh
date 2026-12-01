@@ -1,0 +1,1 @@
+../../../scripts/rosa-e2e-test.sh
