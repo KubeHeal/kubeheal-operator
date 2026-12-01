@@ -89,7 +89,7 @@ data:
     {{- end }}
   {{- end }}
 ---
-{{- /*
+{{/*
   Post-install/post-upgrade hook: prints prerequisite status to operator logs
   so users see warnings when running `oc logs` on the operator pod.
 */ -}}
